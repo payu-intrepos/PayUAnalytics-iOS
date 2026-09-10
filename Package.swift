@@ -12,12 +12,20 @@ let package = Package(
         // Products define the executables and libraries a package produces, and make them visible to other packages.
         .library(
             name: "PayUIndia-Analytics",
-            targets: ["PayUAnalytics"]),
+            targets: ["PayUAnalyticsWrapper"]),
     ],
     dependencies: [
         .package(name: "PayUIndia-NetworkReachability", url: "https://github.com/payu-intrepos/PayUNetworkReachability-iOS.git", from: VERSION_NETWORK_REACHABILITY),
     ],
     targets: [
-        .binaryTarget(name: "PayUAnalytics", path: "./PayUAnalyticsKit.xcframework")
+        .binaryTarget(name: "PayUAnalytics", path: "./PayUAnalyticsKit.xcframework"),
+        .target(
+            name: "PayUAnalyticsWrapper",
+            dependencies: [
+                "PayUAnalytics",
+                .product(name: "PayUIndia-NetworkReachability", package: "PayUIndia-NetworkReachability"),
+            ],
+            path: "Sources/PayUAnalyticsWrapper"
+        ),
     ]
 )
