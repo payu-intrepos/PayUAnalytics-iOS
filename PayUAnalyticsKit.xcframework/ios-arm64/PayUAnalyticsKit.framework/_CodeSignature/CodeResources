@@ -10,27 +10,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		b0VznFdfH3XP0SFOPmV7vMJqjyE=
+		G/3FSrEdtXgui+fpIsCJgu3pA4M=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		V+AbsroViwWZfNSAYT2Pw/EyyBY=
+		zNzIADIhQ1FE0uyttuoDhRUOKu0=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		o2BKCkCLZy9h74VAUvti1ubppQo=
+		mRaX7TMcwA0BUzepHa5w1uguP7o=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		VtwiF9KM3rfLSZ6/K7W8m6LCxqE=
+		92c3gGlLXbxPM5QYY66jCd8XJ00=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		o2BKCkCLZy9h74VAUvti1ubppQo=
+		mRaX7TMcwA0BUzepHa5w1uguP7o=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		Nq9248DOF1Y2cuIjJ7K1VWySgqE=
+		IAaN0jYO29c75ps4pLbe1uaE/14=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -54,35 +54,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Jf43VPftcHZ+AQnf8W0ifcv9zEJaOsWxgd0SvmVihU=
+			os0huYDQvbo6TkqK2ZHK7s5vJbSTmz5DRgAmCauHpX0=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q9Tlh9v9d4NTXpknm+x7XLDzZJnMWy0EaMyXSvCdp/c=
+			Zit95GCSMPvJf9hDdK+GsVNqeMxGdkXU6cr1NDPxilg=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y3NSOnKBsrg8hCfBRQ68SBDCq6Jt0b69h87nmzdZI3E=
+			isbo7MKN41Xjw3A9r6EYhaoylkyN/YQyrw3QSsuA5CY=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q9Tlh9v9d4NTXpknm+x7XLDzZJnMWy0EaMyXSvCdp/c=
+			Zit95GCSMPvJf9hDdK+GsVNqeMxGdkXU6cr1NDPxilg=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DE0i/rheyPsFwRvx2IX65S/asaSG8+QU1KTp0wX5zME=
+			VMsin+qaZY90KmMdhtRHD3+2nSifd0gDN2kFZlkDDiQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

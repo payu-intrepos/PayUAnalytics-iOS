@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		88eSw/WVSDnH3UtaDErTel6sDJo=
+		rqmbSCPT+0sY/cQEz80+2d9bwJw=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		V+AbsroViwWZfNSAYT2Pw/EyyBY=
+		zNzIADIhQ1FE0uyttuoDhRUOKu0=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		9UEc99XXUCmPeN+aFZ/LiOvAuoE=
+		NpqO7PblsGSlmbuEh09PmfKDtYw=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		CRfE+HZ36DFveUj/xxgZGuQa8fs=
+		FGp1eBY62tHOan2x5h2Sl5ilECY=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		9UEc99XXUCmPeN+aFZ/LiOvAuoE=
+		NpqO7PblsGSlmbuEh09PmfKDtYw=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		r+0WNiggw2O4ekFpNYlL/MfQpSI=
+		onvzkyIm1cdzVouQRqRUG5+rftE=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		V+AbsroViwWZfNSAYT2Pw/EyyBY=
+		zNzIADIhQ1FE0uyttuoDhRUOKu0=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		UKNA07414CuxvkkoWcDD6BDjApw=
+		bMTWAeB22CjWkIrFWuSM75TWpEo=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		xicirl3oj0uSf7bUGiOIO916ONM=
+		4epJEXbePqGJA3OTvlg8ygQy79M=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		UKNA07414CuxvkkoWcDD6BDjApw=
+		bMTWAeB22CjWkIrFWuSM75TWpEo=
 		</data>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		+k/fuWx/TYNCa2RVcxfyC47QXG0=
+		snY4Xp+It4vhMBluNQJSZ4WC/Xg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -74,70 +74,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Jf43VPftcHZ+AQnf8W0ifcv9zEJaOsWxgd0SvmVihU=
+			os0huYDQvbo6TkqK2ZHK7s5vJbSTmz5DRgAmCauHpX0=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e4v6ho7EwYQdOApYbVwdbG1MBBk3dmWpnfIihIZb1G8=
+			A0EVDpf90YsqJEItA3pDOlAt+U7VFaBIZ4RSCPvgcpY=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZFjPjkweMscC6/EFle0mbhO9iD1vS2l5ZjoYso58dKM=
+			ZhopLu3iiqS1FtqsTdE01c8SgUIN1GW/LXYurLvh/v8=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e4v6ho7EwYQdOApYbVwdbG1MBBk3dmWpnfIihIZb1G8=
+			A0EVDpf90YsqJEItA3pDOlAt+U7VFaBIZ4RSCPvgcpY=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R2lLKo+tgFWX9EeyGTJvsXG9aB3qZVLNctxifZHpwa4=
+			+e/ZE1frmfo4DRZ8KNvUebJ8huBJrNN+lBxESyyERdA=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Jf43VPftcHZ+AQnf8W0ifcv9zEJaOsWxgd0SvmVihU=
+			os0huYDQvbo6TkqK2ZHK7s5vJbSTmz5DRgAmCauHpX0=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3ME0fgofTqAQziZh6cL/7NFU6VFOJ5hBFMRLWNl/kJQ=
+			sXSMgp4njmzchwCsHYVAymtNvmwmo2/W/lGTR8Rtxu4=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iEcpVWj67N79vCryzR+I7CJu+lQ+CGQ9sMKMIXYR/Y8=
+			Zrc4DIXVPw23VFwgEVuf+CUXcIRnF4S7sGuzA7FG2FI=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3ME0fgofTqAQziZh6cL/7NFU6VFOJ5hBFMRLWNl/kJQ=
+			sXSMgp4njmzchwCsHYVAymtNvmwmo2/W/lGTR8Rtxu4=
 			</data>
 		</dict>
 		<key>Modules/PayUAnalyticsKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PeZmO3MBmW4mCB1lXftQDbvvnwUw8LV8padPqi59byw=
+			FjFLTTM43xtVVw6p6rmhAKBZsEwYBB8lVkr6gQa/yE8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
