@@ -3,11 +3,11 @@
 
 import PackageDescription
 
-let VERSION_NETWORK_REACHABILITY: PackageDescription.Version = "2.1.1"
+let VERSION_NETWORK_REACHABILITY: PackageDescription.Version = "3.0.0"
 
 let package = Package(
     name: "PayUIndia-Analytics",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v15)],
     products: [
         // Products define the executables and libraries a package produces, and make them visible to other packages.
         .library(
